@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNP Main Page Clone</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+  <style>
+    body { margin:0; font-family:Arial; background:#000; color:#fff; }
+    .navbar {
+      width:100%; padding:18px 40px; display:flex; justify-content:space-between;
+      align-items:center; background:#000; position:sticky; top:0; z-index:100;
+    }
+    .navbar img { height:50px; }
+    .nav-links a {
+      color:#fff; text-decoration:none; margin-left:28px; font-size:17px;
+    }
+    .btn {
+      background:#e40000; color:#fff; padding:12px 25px; border-radius:30px;
+      text-decoration:none; margin-left:20px; display:inline-flex; align-items:center;
+    }
+    .btn i { margin-left:8px; }
+    .hero {
+      width:100%; height:500px;
+      background:url('https://images.unsplash.com/photo-1498654896293-37aacf113fd9') center/cover no-repeat;
+      position:relative;
+    }
+    .hero-tag {
+      position:absolute; bottom:20px; left:20px; background:#e40000;
+      padding:10px 20px; font-size:22px; font-weight:bold;
+    }
+    .brand-section { text-align:center; padding:60px 20px; }
+    .brand-section h1 { font-size:45px; font-weight:bold; }
+    .brand-section p { font-size:17px; margin-top:10px; opacity:.8; }
+
+    .brand-grid {
+      margin:auto; max-width:1200px; display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:25px;
+      padding:40px 20px;
+    }
+
+    .brand-card {
+      background:#fff; color:#000; border-radius:12px; padding:25px 20px;
+      text-align:center; transition:.3s;
+    }
+    .brand-card img { width:100%; }
+    .brand-card:hover { transform:translateY(-6px); }
+    .brand-btn {
+      margin-top:20px; display:inline-block; background:#000;
+      padding:12px 30px; border-radius:30px; color:#fff; text-decoration:none;
+    }
+    .brand-grid{
+      background-color: #000000;
+    }
+    .brand-section{
+      background-color: #000000;
+    }
+.col-md-8{
+background-color: #000000;
+color: #fff;
+width: 100%;
+height: 300px;
+}
+p{
+  color: #fff;
+  font-size: xx-large;
+}
+center{
+  .cover-cards-section {
+    width: 100%;
+    background-color: #000000;
+    padding: 50px 0;
+  }
+  .cover-card {
+    width: 100%;
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .cover-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    z-index: 1;
+  }
+  .cover-card-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    padding: 30px;
+    width: 100%;
+  }
+  .cover-card-content h3 {
+    font-size: 28px;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+  }
+  .cover-card-content p {
+    font-size: 16px;
+    margin: 8px 0;
+    color: #e0e0e0;
+    line-height: 1.5;
+  }
+  .cover-cards-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+}
+.aa{
+  background-color: #000000;
+}
+.a{
+  color: white;
+  text-decoration: none;
+  border: 1px solid rgb(249, 247, 247);
+  display: flex;
+  justify-content: center;
+  background-color: black;
+}
+.card-text{
+  color: #e0e0e0;
+  background-color: #000000;
+  
+}
+.card-body{
+  background-color: #000;
+}
+#d{
+  display: flex;
+  justify-content: center;
+}
+  body {
+        margin: 0;
+        padding: 0;
+        font-family: "Times New Roman", serif;
+        background: black;
+    }
+
+    .container {
+        width: 90%;
+        margin: 40px auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+    }
+
+    .card {
+        background: white;
+        padding: 40px 20px;
+        border-radius: 8px;
+        text-align: center;
+    }
+
+    .pin {
+        width: 45px;
+        margin-bottom: 15px;
+    }
+
+    .soon {
+        color: #d9534f;
+        font-size: 13px;
+        letter-spacing: 3px;
+        margin-bottom: 10px;
+    }
+
+    .title {
+        font-size: 26px;
+        font-weight: bold;
+    }
+
+    .express {
+        font-weight: normal;
+        font-size: 22px;
+    }
+
+    .location {
+        margin-top: 10px;
+        font-size: 20px;
+    }
+    body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+.footer {
+    background: #111;
+    color: #fff;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer .col {
+    width: 23%;
+    min-width: 200px;
+    margin-bottom: 20px;
+}
+
+.footer h2, .footer h3 {
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #ddd;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #ccc;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #fff;
+}
+
+.bottom {
+    text-align: center;
+    background: #111;
+    color: #aaa;
+    padding: 10px;
+    font-size: 13px;
+    border-top: 1px solid #333;
+}
+
+
+@media (max-width: 768px) {
+    .footer .col {
+        width: 48%;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer .col {
+        width: 100%;
+    }
+}
+.col-md-4{
+  background-color: #000;
+}
+  .follow-column {
+    color: #fff;
+    max-width: 220px;
+    text-align: center;
+    padding-left: 20px; 
+  }
+
+  .follow-title{
+    font-family: "Georgia", serif;
+    font-size: 20px;
+    margin-bottom: 18px;
+    color: #fff;
+  }
+
+  .socials {
+    display:flex;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 22px;
+  }
+
+  .soc-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:46px;
+    height:46px;
+    border-radius:50%;
+    background:#e22328; 
+    text-decoration:none;
+    box-shadow: 0 2px 0 rgba(0,0,0,0.25) inset;
+  }
+
+  .soc-icon{
+    width:20px;
+    height:20px;
+  }
+
+  .store-buttons{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    align-items:center;
+  }
+
+  .app-btn{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    width:170px;
+    padding:10px 12px;
+    border-radius:6px;
+    background:#0b0b0b; /* dark button */
+    border:1px solid rgba(255,255,255,0.06);
+    text-decoration:none;
+    color:#fff;
+    box-shadow: 0 2px 0 rgba(0,0,0,0.5);
+  }
+
+  .app-logo{
+    width:34px;
+    height:34px;
+    flex: 0 0 34px;
+  }
+
+  .app-text small{
+    display:block;
+    font-size:10px;
+    line-height:1;
+    opacity:0.7;
+  }
+
+  .app-text strong{
+    display:block;
+    font-size:14px;
+    line-height:1;
+  }
+
+  
+  @media (max-width:640px){
+    .follow-column{ max-width:100%; padding-left:0; text-align:center; }
+    .socials{ justify-content:center; }
+  }
+  </style>
+</head>
+<body>
+
+
+  <div class="navbar">
+    <img src="./C.png" />
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Publications</a>
+      <a class="btn" href="#">Get a Franchise</a>
+      <a class="btn" href="#">Order Online <i class="ri-arrow-right-line"></i></a>
+    </div>
+  </div>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="4000">
+        <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9" class="d-block w-100" alt="slide1">
+      </div>
+      <div class="carousel-item" data-bs-interval="4000">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" class="d-block w-100" alt="slide2">
+      </div>
+      <div class="carousel-item" data-bs-interval="4000">
+        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" class="d-block w-100" alt="slide3">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <div class="brand-section">
+    <h1 style="color: aliceblue;">Welcome to <span style="color:#fff">Salt'n Pepper</span><br>Restaurants! Our Brands</h1>
+    <p style="color: aliceblue;">Please click our brands below for further information, reservations or to order online!</p>
+  </div>
+
+  <div class="brand-grid">
+    <div class="brand-card">
+    <img src="download (1).jpeg">
+      <a class="brand-btn" href="#">Order Now</a>
+    </div>
+
+    <div class="brand-card">
+      <img src="download (2).jpeg">
+      <a class="brand-btn" href="#">Order Now</a>
+    </div>
+
+    <div class="brand-card">
+      <img src="download (3).jpeg">
+      <a class="brand-btn" href="#">Reserve a Table</a>
+    </div>
+
+    <div class="brand-card">
+      <img src="download.jpeg">
+      <a class="brand-btn" href="#">Order Now</a>
+    </div>
+  </div>
+  <section class="brand-section">
+   <h1 style="color: aliceblue;">
+      Restaurant Franchises
+
+    </h1>
+    <h5 style="color: aliceblue;">
+      
+Each of our franchises are individually managed. For further details, kindly contact them directly.
+
+
+    </h5></section>
+    <div class="aa">
+   
+<div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; margin-bottom:80px;">
+<div style="flex:1; min-width:300px; padding-right:20px;">
+<h3 style="color:#e40000; letter-spacing:3px;">ISLAMABAD</h3>
+<h1 style="font-size:40px; margin-top:10px; color: #e0e0e0;">Salt'n Pepper <span style="font-weight:300;">Restaurant</span></h1>
+<p style="margin-top:20px;"><i class="ri-map-pin-line"></i> Plot# 55, Shabbir Plaza, Blue Area, F-6, Islamabad</p>
+<p><i class="ri-phone-line"></i> Ph: 051-2604904-6</p>
+<a href="#" class="btn" style="margin-top:20px;color:#e0e0e0; display:inline-block; border:2px solid #fff; background:none;">Get Directions <i class="ri-arrow-right-line"></i></a>
+</div>
+<img src="./download (4).jpeg" style="width:45%; min-width:300px; border-radius:12px;" />
+</div>
+
+
+
+<div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; margin-bottom:80px; flex-direction:row-reverse;">
+<div style="flex:1; min-width:300px; padding-left:20px;">
+<h3 style="color:#e40000; letter-spacing:3px;">FAISALABAD</h3>
+<h1 style="font-size:40px; margin-top:10px; color: #e0e0e0;">Salt'n Pepper <span style="font-weight:300;">Restaurant</span></h1>
+<p style="margin-top:20px;"><i class="ri-map-pin-line"></i> 4-Kohinoor City, Faisalabad</p>
+<p><i class="ri-phone-line"></i> Ph: 041-8711404</p>
+<a href="#" class="btn" style="margin-top:20px;color:#e0e0e0; display:inline-block; border:2px solid #fff; background:none;">Get Directions <i class="ri-arrow-right-line"></i></a>
+</div>
+<img src="./images (1).jpeg" style="width:45%; min-width:300px; border-radius:12px;" />
+</div>
+
+
+
+<div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; margin-bottom:80px;">
+<div style="flex:1; min-width:300px; padding-right:20px;">
+<h3 style="color:#e40000; letter-spacing:3px;">BAHAWALPUR</h3>
+<h1 style="font-size:40px; margin-top:10px; color: #e0e0e0;">Salt'n Pepper <span style="font-weight:300;">Restaurant</span></h1>
+<p style="margin-top:20px;"><i class="ri-map-pin-line"></i> D.C Chowk, opposite Commissioner House, Bahawalpur</p>
+<p><i class="ri-phone-line"></i> Ph: 062-2740271-2</p>
+<a href="#" class="btn" style="margin-top:20px;color:#e0e0e0; display:inline-block; border:2px solid #fff; background:none;">Get Directions <i class="ri-arrow-right-line"></i></a>
+</div>
+<img src="./images.jpeg" style="width:45%; min-width:300px; border-radius:12px;" />
+</div>
+
+<div class="s" style="background-color: #000;">
+</section>
+</div>
+
+
+  <div class="container my-5" style="background-color: #000000;">
+  <div class="row g-4" style="background-color: #000;">
+
+
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="./download (1).jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Best quality food</p>
+      <a href="#" class="a">get directions</a>
+        </div>
+      </div>
+    </div>
+
+  
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="./download (2).jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Fresh & tasty meals.</p>
+       <a href="#" class="a">get directions</a>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="./download (3).jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Delicious fast food.</p>
+       <a href="#" class="a">get directions</a>
+        </div>
+      </div>
+    </div>
+
+  
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="https://images.unsplash.com/photo-1542281286-9e0a16bb7366" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Hot & fresh pizza.</p>
+       <a href="#" class="a">get directions</a>
+
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Luxury interior.</p>
+       <a href="#" class="a">get directions</a>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="https://images.unsplash.com/photo-1553621042-f6e147245754" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Fresh salads & greens.</p>
+       <a href="#" class="a">get directions</a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Hot BBQ food.</p>
+       <a href="#" class="a">get directions</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Healthy breakfast.</p>
+       <a href="#" class="a">get directions</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Organic food.</p>
+       <a href="#" class="a">get directions</a>
+        </div>
+      </div>
+    </div>
+<center>
+  
+    <div class="col-md-4">
+      <div class="card" style="background-color: #000;">
+        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title" style="color: #e0e0e0;">salt  n'pepper</h5>
+          <p class="card-text">Street food special.</p>
+       <a href="#" class="a">get directions</a>
+        </div>
+      </div>
+    </div>
+
+<div class="x" style="background-color: #000;">
+
+  </div>
+</div>
+</div>
+<h1 id="d" style="color: #e0e0e0;">Salt'n Pepper
+Village Franchise</h1>
+</center>
+<div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; margin-bottom:80px;">
+<div style="flex:1; min-width:300px; padding-right:20px;">
+<h3 style="color:#e40000; letter-spacing:3px;">GUJRANWALA</h3>
+<h1 style="font-size:40px; margin-top:10px; color: #e0e0e0;">Salt'n Pepper <span style="font-weight:300;">Restaurant</span></h1>
+<p style="margin-top:20px;"><i class="ri-map-pin-line"></i> D.C Chowk, opposite Commissioner House, Bahawalpur</p>
+<p><i class="ri-phone-line"></i> Ph: 062-2740271-2</p>
+<a href="#" class="btn" style="margin-top:20px;color:#e0e0e0; display:inline-block; border:2px solid #fff; background:none;">Get Directions <i class="ri-arrow-right-line"></i></a>
+</div>
+<img src="./images.jpeg" style="width:45%; min-width:300px; border-radius:12px;" />
+</div>
+<div></div>
+<div class="k">
+  <h1 style="color: #e0e0e0;">Salt'n Pepper
+Express Franchises (Opening Soon)</h1>
+
+<div class="container">
+
+    
+    <div class="card">
+        <img class="pin" src="https://cdn-icons-png.flaticon.com/512/535/535239.png" alt="Pin">
+        <div class="soon">OPENING SOON</div>
+        <div class="title">Salt'n Pepper <span class="express">Express</span></div>
+        <div class="location">Blue World City<br>Rawalpindi</div>
+    </div>
+
+  
+    <div class="card">
+        <img class="pin" src="https://cdn-icons-png.flaticon.com/512/535/535239.png" alt="Pin">
+        <div class="soon">OPENING SOON</div>
+        <div class="title">Salt'n Pepper <span class="express">Express</span></div>
+        <div class="location">Al-Jalil Garden<br>Sharqpur</div>
+    </div>
+
+    
+    <div class="card">
+        <img class="pin" src="https://cdn-icons-png.flaticon.com/512/535/535239.png" alt="Pin">
+        <div class="soon">OPENING SOON</div>
+        <div class="title">Salt'n Pepper <span class="express">Express</span></div>
+        <div class="location">Al-Jalil Garden<br>Sadhoke</div>
+    </div>
+
+    
+    <div class="card">
+        <img class="pin" src="https://cdn-icons-png.flaticon.com/512/535/535239.png" alt="Pin">
+        <div class="soon">OPENING SOON</div>
+        <div class="title">Salt'n Pepper <span class="express">Express</span></div>
+        <div class="location">Al-Jalil Garden<br>Sheikhupura</div>
+    </div>
+
+    
+    <div class="card">
+        <img class="pin" src="https://cdn-icons-png.flaticon.com/512/535/535239.png" alt="Pin">
+        <div class="soon">OPENING SOON</div>
+        <div class="title">Salt'n Pepper <span class="express">Express</span></div>
+        <div class="location">Okara</div>
+    </div>
+
+  
+    <div class="card">
+        <img class="pin" src="https://cdn-icons-png.flaticon.com/512/535/535239.png" alt="Pin">
+        <div class="soon">OPENING SOON</div>
+        <div class="title">Salt'n Pepper <span class="express">Express</span></div>
+        <div class="location">Kharian</div>
+    </div>
+
+</div>
+    </div>
+
+<footer class="footer">
+
+    <div class="col">
+        <h2>Salt’n Pepper Restaurant</h2>
+        <p>
+            The Salt’n Pepper Restaurants are an example of gracious dining, outstanding service,
+            and classic cuisine. A perfect place for family occasions and business dinners.
+        </p>
+        <a href="#">Terms & conditions</a> ·
+        <a href="#">Privacy policy</a>
+    </div>
+
+    <div class="col">
+        <h3>Site Links</h3>
+        <a href="#">Home</a><br>
+        <a href="#">About Us</a><br>
+        <a href="#">Publications</a><br>
+        <a href="#">Get a Franchise</a><br>
+        <a href="#">Feedback</a><br>
+        <a href="#">Contact us</a>
+    </div>
+
+    <div class="col">
+        <h3>Contact Us</h3>
+        <p><strong>Address:</strong><br>
+            23-Usman Block, New Garden Town, Lahore, Pakistan</p>
+
+        <p><strong>Phone:</strong><br>
+            +92 42 358 509 31<br>
+            +92 42 358 509 30</p>
+
+        <p><strong>Email:</strong><br>
+            snpfood@brain.net.pk</p>
+
+        <p><strong>Delivery:</strong><br>
+            +92 42 111 100 678<br>
+            +92 03 111 444 610</p>
+    </div>
+
+    <div class="col">
+      
+<div class="follow-column">
+  <h3 class="follow-title">Follow Us</h3>
+
+  <div class="socials">
+    <a href="#" class="soc-btn" aria-label="Facebook">
+      
+      <svg viewBox="0 0 24 24" class="soc-icon" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+        <path d="M22 12.07C22 6.49 17.52 2 11.95 2S2 6.49 2 12.07c0 4.99 3.66 9.13 8.44 9.92v-7.03H7.9v-2.89h2.53V9.4c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.23.2 2.23.2v2.46h-1.25c-1.23 0-1.61.76-1.61 1.54v1.85h2.74l-.44 2.89h-2.3V22C18.34 21.2 22 17.06 22 12.07z" fill="#fff"/>
+      </svg>
+    </a>
+
+    <a href="#" class="soc-btn" aria-label="Instagram">
+  
+      <svg viewBox="0 0 24 24" class="soc-icon" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+        <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.5A4.5 4.5 0 1 0 16.5 13 4.5 4.5 0 0 0 12 8.5zm5.2-3.4a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1z" fill="#fff"/>
+      </svg>
+    </a> <a href="#" class="soc-btn" aria-label="Twitter">
+    
+      <svg viewBox="0 0 24 24" class="soc-icon" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+        <path d="M22 5.92c-.66.3-1.36.5-2.08.6a3.6 3.6 0 0 0 1.58-1.99c-.7.42-1.47.73-2.29.9A3.6 3.6 0 0 0 12 8.4c0 .28.03.55.09.81A10.2 10.2 0 0 1 3.1 6.3a3.6 3.6 0 0 0 1.12 4.8c-.6 0-1.16-.18-1.65-.46v.04a3.6 3.6 0 0 0 2.88 3.52c-.28.08-.57.12-.86.12-.21 0-.42-.02-.62-.06a3.6 3.6 0 0 0 3.36 2.5A7.22 7.22 0 0 1 2 19.54a10.2 10.2 0 0 0 5.5 1.62c6.6 0 10.2-5.47 10.2-10.2v-.46A7.34 7.34 0 0 0 22 5.92z" fill="#fff"/>
+      </svg>
+    </a>
+  </div>
+
+  <div class="store-buttons">
+    <a class="app-btn" href="#" aria-label="Download on the App Store">
+      <svg class="app-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.365 1.43c-.87.06-1.93.56-2.56 1.2-.56.58-1.05 1.46-.86 2.33.96.03 2.08-.58 2.69-1.2.6-.61 1.16-1.55.73-2.34zM20.5 7.2c-.6-1.6-2.05-2.87-3.73-3.13-1.32-.22-2.78.28-3.8.28-1.06 0-2.73-.34-4.33.99-1.88 1.51-3.31 4.75-1.51 8.05 1.02 1.8 2.65 3.75 4.56 3.67 1.76-.08 2.43-1.12 4.56-1.12 2.12 0 2.69 1.12 4.55 1.08 1.87-.04 3.05-1.83 4.06-3.64 1.05-1.88 1.32-3.7.54-4.9-1.04-1.83-2.87-2.38-3.26-2.48z" fill="#fff"/></svg>
+      <div class="app-text">
+        <small>Download on the</small>
+        <strong>App Store</strong>
+      </div>
+    </a>
+
+    <a class="app-btn" href="#" aria-label="Get it on Google Play">
+      <svg class="app-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 2.5v19l13.8-9.5L3.5 2.5z" fill="#fff"/></svg>
+      <div class="app-text">
+        <small>GET IT ON</small>
+        <strong>Google Play</strong>
+      </div>
+    </a>
+  </div>
+</div>
+    </div>
+
+</footer>
+
+<div class="bottom">
+    © 2025 Snp Main — Powered by tossdown.com
+</div>
+
+</body>
+</html>
